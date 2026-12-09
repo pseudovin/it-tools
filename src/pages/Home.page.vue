@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { useHead } from '@vueuse/head';
+import { useHead } from '@unhead/vue';
 import { computed, ref } from 'vue';
 import Draggable from 'vuedraggable';
 import { IconSearch, IconSparkles } from '@tabler/icons-vue';

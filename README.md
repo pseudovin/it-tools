@@ -41,13 +41,14 @@ The Vite production build is written to `dist/`. The application is a client-sid
 
 Configure the Hostinger Node.js Web App for the `tools.kotakdigital.com` subdomain:
 
-- Node.js: 22.x (22.12 or later)
+- Framework preset: Vue.js or Vite
+- Runtime: Node.js 22.x (22.12 or later)
 - Package manager: pnpm 9.15.9
-- Install: `pnpm install --no-frozen-lockfile` for the first dependency refresh, then `pnpm install --frozen-lockfile`
-- Build: `pnpm build`
+- Install: Hostinger detects pnpm from `pnpm-lock.yaml`
+- Build command: `pnpm build`
 - Output directory: `dist`
 
-Configure SPA fallback so unknown paths are served through `index.html`. If Hostinger's Vue/Vite preset handles this automatically, verify direct navigation to a tool URL after deployment.
+Output directory: `dist`. Hostinger's frontend web-app deployment serves the built Vite application; verify direct navigation to a tool URL after deployment.
 
 ## Attribution and license
 

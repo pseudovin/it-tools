@@ -1,10 +1,23 @@
 <script setup lang="ts">
-import { IconInfoCircle } from '@tabler/icons-vue';
+import { IconInfoCircle, IconMoon, IconSun } from '@tabler/icons-vue';
+import { useStyleStore } from '@/stores/style.store';
+
+const styleStore = useStyleStore();
+const { isDarkTheme } = toRefs(styleStore);
 </script>
+
 <template>
   <c-tooltip :tooltip="$t('home.nav.about')" position="bottom">
     <c-button circle variant="text" to="/about" :aria-label="$t('home.nav.aboutLabel')">
       <n-icon size="23" :component="IconInfoCircle" />
+    </c-button>
+  </c-tooltip>
+
+  <!-- Kept in source for future use, intentionally hidden for the dark-only product. -->
+  <c-tooltip v-if="false" :tooltip="isDarkTheme ? $t('home.nav.lightMode') : $t('home.nav.darkMode')" position="bottom">
+    <c-button circle variant="text" :aria-label="$t('home.nav.mode')" @click="() => styleStore.toggleDark()">
+      <n-icon v-if="isDarkTheme" size="25" :component="IconSun" />
+      <n-icon v-else size="25" :component="IconMoon" />
     </c-button>
   </c-tooltip>
 </template>

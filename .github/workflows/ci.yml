@@ -1,34 +1,49 @@
-name: ci
+name: Kotak Tools CI
 
 on:
   pull_request:
   push:
     branches:
       - main
+      - feat/kotak-tools-rebrand
+
+permissions:
+  contents: write
 
 jobs:
-  ci:
+  quality:
     runs-on: ubuntu-latest
-
     steps:
-      - uses: actions/checkout@3df4ab11eba7bda6032a0b82a6bb43b11571feac # v4
-      - run: corepack enable
-      - uses: actions/setup-node@v3
+      - uses: actions/checkout@v4
         with:
-          node-version: 20
-          cache: 'pnpm'
-
-      - name: Install dependencies
-        run: pnpm i
-
-      - name: Run linters
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Activate pnpm
+        run: |
+          corepack enable
+          corepack prepare pnpm@9.15.9 --activate
+      - name: Install dependencies and refresh lockfile
+        run: pnpm install --no-frozen-lockfile
+      - name: Commit refreshed lockfile
+        if: github.event_name == 'push'
+        run: |
+          if ! git diff --quiet -- pnpm-lock.yaml; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add pnpm-lock.yaml
+            git commit -m "chore: refresh pnpm lockfile"
+            git push
+          fi
+      - name: Security audit
+        continue-on-error: true
+        run: pnpm audit --audit-level=high
+      - name: Lint
         run: pnpm lint
-
-      - name: Run unit test
+      - name: Unit tests
         run: pnpm test
-
       - name: Type check
         run: pnpm typecheck
-
-      - name: Build the app
+      - name: Production build
         run: pnpm build

@@ -6,6 +6,7 @@ on:
     branches:
       - main
       - feat/kotak-tools-rebrand
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -27,7 +28,7 @@ jobs:
       - name: Install dependencies and refresh lockfile
         run: pnpm install --no-frozen-lockfile
       - name: Commit refreshed lockfile
-        if: github.event_name == 'push'
+        if: github.event_name == 'push' && github.ref_name == 'feat/kotak-tools-rebrand'
         run: |
           if ! git diff --quiet -- pnpm-lock.yaml; then
             git config user.name "github-actions[bot]"
@@ -37,7 +38,6 @@ jobs:
             git push
           fi
       - name: Security audit
-        continue-on-error: true
         run: pnpm audit --audit-level=high
       - name: Lint
         run: pnpm lint

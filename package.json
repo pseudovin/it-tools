@@ -145,7 +145,8 @@
     "vue-tsc": "^3.4.1",
     "unplugin-auto-import": "^21.1.0",
     "rollup": "^4.70.0",
-    "workbox-build": "^7.4.1"
+    "workbox-build": "^7.4.1",
+    "unocss-preset-scrollbar": "^4.0.0"
   },
   "contributors": [
     "Corentin Thomasset (original IT Tools project)"

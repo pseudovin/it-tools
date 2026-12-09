@@ -25,7 +25,7 @@ export default defineConfig({
       compositionOnly: true,
       fullInstall: true,
       strictMessage: false,
-      include: [resolve(__dirname, 'locales/**')],
+      include: [resolve(import.meta.dirname, 'locales/**')],
     }),
     AutoImport({
       imports: ['vue', 'vue-router', '@vueuse/core', 'vue-i18n', {

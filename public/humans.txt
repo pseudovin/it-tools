@@ -1,4 +1,12 @@
-/* TEAM */
-Developer: Corentin Thomasset
-Site: https://github.com/CorentinTh
-Twitter: @cthmsst
+/* PROJECT */
+Product: Kotak Tools
+Organization: Kotak Digital
+Website: https://tools.kotakdigital.com
+
+/* ORIGINAL PROJECT */
+Original project: IT Tools
+Original creator: Corentin Thomasset
+Project: https://github.com/CorentinTh/it-tools
+
+/* CURRENT MAINTENANCE */
+Maintained by: Kotak Digital

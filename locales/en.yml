@@ -1,50 +1,33 @@
 home:
   categories:
-    newestTools: Newest tools
-    favoriteTools: 'Your favorite tools'
-    allTools: 'All the tools'
+    newestTools: Recently added
+    favoriteTools: Your favorites
+    allTools: All tools
     favoritesDndToolTip: 'Drag and drop to reorder favorites'
-  subtitle: 'Handy tools for developers'
-  toggleMenu: 'Toggle menu'
+  subtitle: 'Digital tools. All in one place.'
+  toggleMenu: 'Toggle navigation'
   home: Home
-  uiLib: 'UI Lib'
-  support: 'Support IT-Tools development'
-  buyMeACoffee: 'Buy me a coffee'
-  follow:
-    title: 'You like it-tools?'
-    p1: 'Give us a star on'
-    githubRepository: 'IT-Tools GitHub repository'
-    p2: 'or follow us on'
-    twitterXAccount: 'IT-Tools X account'
-    thankYou: 'Thank you!'
+  uiLib: 'UI library'
   nav:
-    github: 'GitHub repository'
-    githubRepository: 'IT-Tools GitHub repository'
-    twitterX: 'X account'
-    twitterXAccount: 'IT Tools X account'
-    about: 'About  IT-Tools'
+    about: 'About Kotak Tools'
     aboutLabel: 'About'
-    darkMode: 'Dark mode'
-    lightMode: 'Light mode'
-    mode: 'Toggle dark/light mode'
 about:
   content: >
-    # About IT-Tools
+    # About Kotak Tools
 
-    This wonderful website, made with ❤ by [Corentin Thomasset](https://corentin.tech?utm_source=it-tools&utm_medium=about) , aggregates useful tools for developer and people working in IT. If you find it useful, please feel free to share it to people you think may find it useful too and don't forget to bookmark it in your shortcut bar!
+    Kotak Tools is a curated collection of practical digital utilities for developers, IT professionals, and everyday work. It is maintained by Kotak Digital.
 
-    IT Tools is open-source (under the GPL-3.0 license) and free, and will always be, but it costs me money to host and renew the domain name. If you want to support my work, and encourage me to add more tools, please consider supporting by [sponsoring me](https://www.buymeacoffee.com/cthmsst).
+    ## Project origin
 
-    ## Technologies
+    This application is a customized fork of IT Tools, an open-source project originally created by Corentin Thomasset. Kotak Digital has adapted the interface, selected tools, and application configuration for this deployment. We are grateful to the original creator and all project contributors.
 
-    IT Tools is made in Vue.js (Vue 3) with the the Naive UI component library and is hosted and continuously deployed by Vercel. Third-party open-source libraries are used in some tools, you may find the complete list in the [package.json](https://github.com/CorentinTh/it-tools/blob/main/package.json) file of the repository.
+    ## Privacy
 
-    ## Found a bug? A tool is missing?
+    Most utilities process the data you enter directly in your browser. Avoid entering sensitive information into any online service unless you understand how that particular tool handles it.
 
-    If you need a tool that is currently not present here, and you think can be useful, you are welcome to submit a feature request in the [issues section](https://github.com/CorentinTh/it-tools/issues/new/choose) in the GitHub repository.
+    ## License and attribution
 
-    And if you found a bug, or something doesn't work as expected, please file a bug report in the [issues section](https://github.com/CorentinTh/it-tools/issues/new/choose) in the GitHub repository.
-
+    This project is distributed under the GNU General Public License version 3.0 (GPL-3.0). The original project notices and license are retained. This website is an independently maintained fork and is not the official IT Tools website.
 404:
   notFound: '404 Not Found'
   sorry: 'Sorry, this page does not seem to exist'
@@ -105,17 +88,9 @@ tools:
     title: JSON to CSV
     description: Convert JSON to CSV with automatic header detection.
 
-  camera-recorder:
-    title: Camera recorder
-    description: Take a picture or record a video from your webcam or camera.
-
   keycode-info:
     title: Keycode info
     description: Find the javascript keycode, code, location and modifiers of any pressed key.
-
-  emoji-picker:
-    title: Emoji picker
-    description: Copy and paste emojis easily and get the unicode and code points value of each emoji.
 
   color-converter:
     title: Color converter
@@ -152,10 +127,6 @@ tools:
   encryption:
     title: Encrypt / decrypt text
     description: Encrypt clear text and decrypt ciphertext using crypto algorithms like AES, TripleDES, Rabbit or RC4.
-
-  random-port-generator:
-    title: Random port generator
-    description: Generate random port numbers outside of the range of "known" ports (0-1023).
 
   yaml-prettify:
     title: YAML prettify and format
@@ -212,10 +183,6 @@ tools:
   user-agent-parser:
     title: User-agent parser
     description: Detect and parse Browser, Engine, OS, CPU, and Device type/model from an user-agent string.
-
-  numeronym-generator:
-    title: Numeronym generator
-    description: A numeronym is a word where a number is used to form an abbreviation. For example, "i18n" is a numeronym of "internationalization" where 18 stands for the number of letters between the first i and the last n in the word.
 
   case-converter:
     title: Case converter
@@ -324,10 +291,6 @@ tools:
   device-information:
     title: Device information
     description: Get information about your current device (screen size, pixel-ratio, user agent, ...)
-
-  pdf-signature-checker:
-    title: PDF signature checker
-    description: Verify the signatures of a PDF file. A signed PDF file contains one or more signatures that may be used to determine whether the contents of the file have been altered since the file was signed.
 
   json-minify:
     title: JSON minify

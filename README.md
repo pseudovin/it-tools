@@ -39,6 +39,17 @@ The Vite production build is written to `dist/`. The application is a client-sid
 
 ## Hostinger deployment
 
+Before the first deployment, regenerate and commit the lockfile after dependency updates:
+
+```sh
+corepack enable
+corepack prepare pnpm@9.15.9 --activate
+pnpm install --no-frozen-lockfile
+git add pnpm-lock.yaml && git commit -m "chore: refresh pnpm lockfile"
+```
+
+The branch CI workflow also performs this refresh on push when GitHub Actions is enabled. Do not deploy with the old lockfile from the original fork.
+
 Configure the Hostinger Node.js Web App for the `tools.kotakdigital.com` subdomain:
 
 - Framework preset: Vue.js or Vite

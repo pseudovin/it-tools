@@ -10,7 +10,6 @@ import IconsResolver from 'unplugin-icons/resolver';
 import Icons from 'unplugin-icons/vite';
 import { NaiveUiResolver } from 'unplugin-vue-components/resolvers';
 import Components from 'unplugin-vue-components/vite';
-import { VitePWA } from 'vite-plugin-pwa';
 import markdown from 'unplugin-vue-markdown/vite';
 import svgLoader from 'vite-svg-loader';
 import { defineConfig, configDefaults } from 'vitest/config';
@@ -39,27 +38,6 @@ export default defineConfig({
     vueJsx(),
     markdown(),
     svgLoader(),
-    VitePWA({
-      registerType: 'autoUpdate',
-      strategies: 'generateSW',
-      manifest: {
-        name: 'Kotak Tools',
-        short_name: 'Kotak Tools',
-        description: 'Digital tools. All in one place.',
-        display: 'standalone',
-        lang: 'en-US',
-        start_url: `${baseUrl}`,
-        orientation: 'any',
-        theme_color: '#101d35',
-        background_color: '#0b1220',
-        icons: [{
-          src: '/kotak-tools.svg',
-          sizes: 'any',
-          type: 'image/svg+xml',
-          purpose: 'any maskable',
-        }],
-      },
-    }),
     Components({
       dirs: ['src/'],
       extensions: ['vue', 'md'],

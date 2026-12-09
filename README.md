@@ -16,7 +16,6 @@ This is an independent community fork. It is not the official IT Tools website a
 - Vite
 - Naive UI and UnoCSS
 - Vue Router and Pinia
-- Progressive Web App support
 
 ## Local development
 
@@ -35,7 +34,7 @@ pnpm dev
 pnpm build
 ```
 
-The Vite production build is written to `dist/`. The application is a client-side web app; it does not need an Express server to execute its utility functions.
+The Vite production build is written to `dist/`. Kotak Tools is deployed as a regular client-side web app (no service worker or offline PWA caching); it does not need an Express server to execute its utility functions.
 
 ## Hostinger deployment
 

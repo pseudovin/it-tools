@@ -23,7 +23,7 @@
   ],
   "scripts": {
     "dev": "vite",
-    "build": "vue-tsc --noEmit && NODE_OPTIONS=--max_old_space_size=4096 vite build",
+    "build": "vue-tsc --noEmit && node --max-old-space-size=4096 ./node_modules/vite/bin/vite.js build",
     "preview": "vite preview --port 5050",
     "test": "npm run test:unit",
     "test:unit": "vitest --environment jsdom",
@@ -97,7 +97,7 @@
     "vuedraggable": "^4.1.0",
     "xml-formatter": "^3.3.2",
     "xml-js": "^1.6.11",
-    "yaml": "^2.2.1"
+    "yaml": "^2.9.1"
   },
   "devDependencies": {
     "@antfu/eslint-config": "^0.41.0",
@@ -123,10 +123,10 @@
     "@vitejs/plugin-vue-jsx": "^5.1.6",
     "@vue/compiler-sfc": "^3.5.47",
     "@vue/runtime-dom": "^3.5.47",
-    "@vue/test-utils": "^2.3.2",
+    "@vue/test-utils": "^2.6.0",
     "@vue/tsconfig": "^0.4.0",
     "consola": "^3.0.2",
-    "eslint": "^8.47.0",
+    "eslint": "^8.57.1",
     "hygen": "^6.2.11",
     "jsdom": "^22.0.0",
     "less": "^4.1.3",
@@ -143,7 +143,9 @@
     "zx": "^7.2.1",
     "unplugin-vue-markdown": "^32.1.1",
     "vue-tsc": "^3.4.1",
-    "unplugin-auto-import": "^21.1.0"
+    "unplugin-auto-import": "^21.1.0",
+    "rollup": "^4.70.0",
+    "workbox-build": "^7.4.1"
   },
   "contributors": [
     "Corentin Thomasset (original IT Tools project)"

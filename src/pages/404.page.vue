@@ -1,7 +1,7 @@
 <script setup lang="ts">
-import { useHead } from '@vueuse/head';
+import { useHead } from '@unhead/vue';
 
-useHead({ title: 'Page not found - IT Tools' });
+useHead({ title: 'Page not found - Kotak Tools' });
 </script>
 
 <template>
